@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <title>Tota Materia</title>
+        <meta charset="utf-8"/>
+        <style>
+            body {
+                background: url(imagens/i-made-some-more-simplistic-jojo-wallpapers-v0-loxw3ue8ucmc1.webp);
+                margin: 50px;
+            }
+            /*Fontes*/
+
+            @font-face {
+                font-family: 'Castellar';
+                src: url(fontes/Castellar.ttf);
+            }
+            
+            /*Caixas*/
+
+            .caixa-geral {
+                background-color: grey;
+                border: 3px solid black;
+                border-radius: 15px;
+                padding: 20px;
+                overflow: hidden;
+            }
+            .caixa-titulo {
+                background-color: #969045;
+                border: 3px solid black;
+                padding: 10px;
+                margin-bottom: 15px; 
+                text-align: center;
+                text-decoration: underline;
+                border-bottom: 3px solid black;
+                color: purple;
+            }
+            .caixa-conta{
+                background-color: #999999;
+                border: 3px solid black;
+                padding: 10px;
+                margin-bottom: 15px; 
+                text-align: center;
+                
+                border-bottom: 3px solid black;
+                color: black;
+                border-radius: 20px;       
+                      
+            }
+
+            /* PAGINAS */
+
+                    .paginas {
+                        display: flex;              
+                        border: 2px solid black;
+                        overflow: hidden;           
+                    }
+                    .paginas a {
+                        color: purple;
+                        padding: 5px;
+                        border-right: 1px solid black;        
+                        background-color: #969045;
+                        width: 100%;
+                        text-align: center;
+                    }
+                    
+
+            h1{
+                text-align: center;
+                font-size: 30px;
+                text-decoration: underline;
+                font-family: Castellar;
+            }
+            h2{
+                text-align: left;
+                text-decoration: underline;
+                font-size: 20px;
+            }
+            h3{
+                text-align: left;
+                text-decoration: underline;
+            }
+            .conta{
+                text-align: center;
+                font-size: 20px;
+            }
+            .texto{
+                text-align: justify;
+                text-indent: 15px;
+            }
+            .equacao{
+                display: flex;
+                gap: 40px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="caixa-geral">
+            <div class="caixa-titulo">
+                <h1>Matemática</h1>
+            </div>
+            <div class="paginas">
+                <a href="Matemática.html">Matemática</a>
+                <a href="Portugês.html">Português</a>
+                <a href="Física.html">Física</a>
+                <a href="História.html">História</a>
+                <a href="Geografia.html">Geografia</a>
+                <a href="Inglês.html">Inglês</a>
+                <a href="Biologia.html">Biologia</a>
+                <a href="Quimica.html">Quimica</a>
+                <a href="Banco_Dados.html">BD</a>
+                <a href="Programação_web.html">PW</a>
+                <a href="Sistemas_Embarcados.html">SE</a>
+                <a href="Programação_Algoritmos.html">PA</a>
+                
+            </div>
+            <h1>Equação de 1° grau</h1>
+            <br>
+            <h2>O que é?</h2>
+            <p>Uma equação de 1º grau é uma igualdade matemática que possui uma incógnita (geralmente representada pela letra x) elevada à potência 1. Sua forma geral é:</p>
+            
+            <p class="caixa-conta">ax + b = 0</p>
+            
+            <p class="texto">O objetivo é descobrir o valor de x que torna a igualdade verdadeira. Para isso, isolamos o x de um lado da equação.</p>
+            
+            <p class="texto">Regra principal: tudo que passa para o outro lado da igualdade troca de sinal. Soma vira subtração, multiplicação vira divisão, e vice-versa.</p>
+
+            <h2>Como Resolver</h2>
+            <p class="texto">O objetivo é descobrir o valor de x. Tudo que passa para o 
+            outro lado da igualdade troca de sinal.</p>
+            
+            <h2>Exemplos:</h2>
+            <div class="caixa-conta">
+            <ol class="equacao" type="a" >
+                <li>
+                    2x+6=x+18<br>
+                    2x-x=18-6<br>
+                    1x=12<br>
+                    x=12/1<br>
+                    x=12
+                </li>
+                <li>
+                    5x-3=2x+9<br>
+                    5x-2x=9+3<br>
+                    3x=12<br>
+                    x=12/3<br>
+                    x=4
+                <li>
+                    3(2x-3)+2(x+1)=3x+18<br>
+                    6x-9+2x+2=3x+18<br>
+                    6x+2x-3x=18+9-2<br>
+                    5x=25<br>
+                    x=25/5<br>
+                    x=5
+                </li>
+                <li>
+                    2x+3(x-5)=4x+9<br>
+                    2x+3x-4x=9+15<br>
+                    1x=24<br>
+                    x=24<br>
+                </li>
+                <li>
+                    x-(2x-1)=23<br>
+                    x-2x+1=23<br>
+                    x-2x=23-1<br>
+                    1x=20<br>
+                    x=20/1
+                </li>
+                <li>
+                    3x+5=2<br>
+                    3x=2-5<br>
+                    3x=-3<br>
+                    x=-3/3<br>
+                    -1
+                </li>
+
+            </ol>
+            </div>
+            <br>
+            <h1>Equação de 2° grau</h1>
+            <br>
+            <h2>O que é?</h2>
+            <p>Uma equação de 2º grau é uma igualdade matemática que possui uma incógnita elevada à potência 2. Sua forma geral é:</p>
+            <p class="caixa-conta">ax² + bx + c = 0</p>
+            <p>Onde a, b e c são números reais e a é diferente de zero.</p>
+            <h2>Como Resolver? — Fórmula de Bhaskara</h2>
+            <p>A forma mais comum de resolver é usando a fórmula de Bhaskara, que é dividida em duas etapas:</p>
+            <p>1º — Calcular o Discriminante (Delta):</p>
+            <p>Δ = b² - 4ac</p>
+            <p>2º — Calcular as Raízes:</p>
+            <p>x = (-b ± √Δ) / 2a</p>
+            <p>O ± significa que existem duas raízes: uma com + e outra com -.</p>
+
+            <h2>Exemplos</h2>
+            <div class="caixa-conta">
+            <ol class="equacao" type="a" >
+                <li>
+                    x²-8x+12=0<br>
+                    Δ=b²-4.a.c<br>
+                    Δ=(-8)²-4.1.12<br>
+                    Δ=64-48<br>
+                    Δ=16<br>
+                    (-8)±√16 /2.1<br>
+                    8±4/2<br>
+                    x¹= 8+4= 12/2 =6<br>
+                    x²= 8-4= 4/2 =2<br>
+                    S{6,2}
+                </li>
+                <li>
+                    x²-5x+6=0<br>
+                    Δ=b²-4.a.c<br>
+                    Δ=(-5)²-4.1.6<br>
+                    Δ=25-24<br>
+                    Δ=1<br>
+                    (-5)±√1 /2.1<br>
+                    5±1/2<br>
+                    x¹= 5+1= 6/2 =3<br>
+                    x²= 5-1= 4/2 =2<br>
+                    S{3,2}
+                <li>
+                    2x²+4x-6=0<br>
+                    Δ=b²-4.a.c<br>
+                    Δ=(4)²-4.2.-6<br>
+                    Δ=16+48<br>
+                    Δ=64<br>
+                    (-4)±√64 /2.2<br>
+                    -4±8/4<br>
+                    x¹= -4+8= 4/4 =1<br>
+                    x²= -4-8= -12/4 =-3<br>
+                    S{1,-3}
+                </li>
+                <li>
+                    3x²-12x+9=0<br>
+                    Δ=b²-4.a.c<br>
+                    Δ=(-12)²-4.3.9<br>
+                    Δ=144-108<br>
+                    Δ=36<br>
+                    (12)±√36 /2.3<br>
+                    12±6/6<br>
+                    x¹= 12+6= 18/6 =3<br>
+                    x²= 12-6= 6/6 =1<br>
+                    S{3,1} 
+                    
+                </li>
+            </ol>
+            </div>
+            <br>
+
+            <h1>Porcentagem</h1>
+
+            <br>
+
+            <h2>O que é?</h2>
+
+            <p>Porcentagem é uma forma de expressar uma proporção em relação a 100. O símbolo usado é %, que significa "por cento", ou seja, "a cada 100".</p>
+            <p>Por exemplo, 25% significa 25 de cada 100.</p>
+
+            <h2>Como Calcular Porcentagem?</h2>
+            <p>Existem duas formas principais:</p>
+            <p>Forma 1 — Usando fração:</p>
+            <p>Divida o valor pelo total e multiplique por 100.</p>
+            <p class="caixa-conta">% = (parte ÷ total) × 100</p>
+            <p>Forma 2 — Usando decimal (mais rápido):</p>
+            <p>Divida a porcentagem por 100 e multiplique pelo valor.</p>
+            <p class="caixa-conta">parte = (% ÷ 100) × total</p>
+
+            <h2>Exemplos</h2>
+            <div class="caixa-conta">
+            <ol class="equacao" type="a" >
+                <li>
+                    30% de 1500<br>
+                    0,3 . 1500=450
+                </li>
+                <li>
+                    12% de 120<br>
+                    0.12 . 120=14,4<br>
+                <li>
+                    27% de 900<br>
+                    0,27 . 900=243
+                </li>
+                <li>
+                   55% de 300<br>
+                   0,55 . 300=165
+                </li>
+            </ol>
+            </div>
+
+            <br>
+            <h1>Regra de Três - Simples</h1>
+            <br>
+
+            <h2>O que é?</h2>
+
+            <p>A regra de três é um método matemático usado para encontrar um valor desconhecido a partir de três valores conhecidos que possuem uma relação entre si.</p>
+            <P>Usada quando temos apenas duas grandezas relacionadas. Pode ser diretamente proporcional ou inversamente proporcional.</P>
+            <P>Diretamente proporcional — quando uma grandeza aumenta, a outra também aumenta.</P>
+            <P>Inversamente proporcional — quando uma grandeza aumenta, a outra diminui.</P>
+
+            <h2>Como Montar:</h2>
+
+            <p>Sempre monte uma tabela com os valores conhecidos e o x no lugar do desconhecido, depois multiplique em cruz.
+            </p>
+            
+            <p class="caixa-conta"></p>
+
+        </div>
+    </body>
+</html>
